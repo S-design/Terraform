@@ -1,0 +1,23 @@
+{
+  "name": "functions",
+  "version": "1.0.0",
+  "description": "Infini Gigs Lambdas",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "School of Tech Academy",
+  "license": "ISC",
+  "dependencies": {
+    "aws-sdk": "^2.950.0",
+    "@types/aws-lambda": "^8.10.152"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

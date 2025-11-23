@@ -1,0 +1,7 @@
+!redirects.js
+!*.config.js
+# standard ignores for when we share code out
+node_modules
+build
+dist
+.DS_Store
